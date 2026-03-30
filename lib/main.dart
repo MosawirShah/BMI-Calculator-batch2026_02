@@ -11,7 +11,7 @@ class BMICalculator extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    print("Build Called");
+    print("Build Called ...");
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       home: InputBmiScreen(),
