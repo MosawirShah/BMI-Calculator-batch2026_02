@@ -23,17 +23,19 @@ class _InputBmiScreenState extends State<InputBmiScreen> {
 
   GenderType selectedGender = GenderType.male;
 
+  changeTheme() {}
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.green[100],
+      //backgroundColor: Colors.green[100],
       appBar: AppBar(
-        backgroundColor: appBarColor,
         title: Text(
           "BMI Calculator",
           style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
         ),
         centerTitle: true,
+        actions: [Switch(value: true, onChanged: changeTheme())],
       ),
       body: Column(
         children: [
@@ -138,7 +140,7 @@ class _InputBmiScreenState extends State<InputBmiScreen> {
                     value: height.toDouble(),
                     thumbColor: Colors.white,
                     inactiveColor: Colors.white60,
-                    activeColor: Colors.white,
+                    // activeColor: Colors.white,
                     onChanged: (value) {
                       setState(() {
                         height = value.toInt();
